@@ -16,7 +16,8 @@ It should contain a path to the package project, i.e.:
 packages: ./
           /Users/casperthule/source/haskell/HFMU/HaskellFmu
 
-```.
+```
+
 ## Local install
 If the package has been locally installed, as described above, it can just be added to build-depends as usual.
 It should work with cabal new-install --lib HaskellFmu, but so far no luck.
