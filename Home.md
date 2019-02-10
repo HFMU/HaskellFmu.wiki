@@ -4,9 +4,10 @@ https://begriffs.com/posts/2014-10-25-creating-package-hackage.html
 # Create and Install local Cabal Package
 To create and Install a local cabal package containing only a library the following command should be executed:
 ```
-cabal new-install --lib HaskellFmu -j1
+cabal new-install --lib HaskellFmu -j1 -v3
 ```
 `j1` is there for debug information.
+`v3` is there for additinoal debug information.
 
 # Use local-created Cabal package
 ## Cabal project file
